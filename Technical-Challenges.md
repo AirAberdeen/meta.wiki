@@ -36,6 +36,9 @@ Your proposal should include:
   * As this is part of an international effort, we expect you to reach out to the community and identify key people you want to involve, keep informed or seek guidance from.
 ---
 # Challenges
+
+![AQA Stack Diagram](https://www.airaberdeen.org/wp-content/uploads/2019/06/thestack-1024x724.png)
+
 ## DHT22 to BME280 upgrade
 Our initial sensor build used DHT22 temperature & humidity sensors. But we quickly found that these sensor (specifically the humidity part) degraded over time when exposed to the Scottish elements. This results in the humidity reading 100%RH on these sensors after a few months. 
 
