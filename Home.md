@@ -1,8 +1,9 @@
 # Introduction
 
 A Group in Aberdeen Scotland working to add air Quality monitors to the sensor.community network.
-https://airaberdeen.org
-https://sensor.community
+
+* https://airaberdeen.org
+* https://sensor.community
 
 # Background
 
